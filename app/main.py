@@ -2,7 +2,7 @@ from fastapi import FastAPI, Request
 from postgrest import APIError
 from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
-from .routers import contratos,clientes,questionario, teste
+from .routers import contratos,clientes,questionario
 
 app = FastAPI()
 
