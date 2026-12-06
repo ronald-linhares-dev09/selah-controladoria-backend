@@ -1,8 +1,8 @@
 from fastapi import APIRouter, Header, Body, Depends, HTTPException
-from auth import supabase
-from schemas.clientes import DataCliente, Status
-from core.security import id_user
-from schemas.contratos import Contrato
+from app.auth import supabase
+from app.schemas.clientes import DataCliente, Status
+from app.core.security import id_user
+from app.schemas.contratos import Contrato
 
 router_v1 = APIRouter(
  prefix='/contratos',

@@ -1,10 +1,10 @@
 from fastapi import APIRouter, Header, Body, Depends, HTTPException,Response
-from auth import supabase
-from schemas.clientes import DataCliente, Status
-from core.security import id_user
+from app.auth import supabase
+from app.schemas.clientes import DataCliente, Status
+from app.core.security import id_user
 import pandas as pd
 from io import BytesIO
-from schemas.questionario import *
+from app.schemas.questionario import *
 from datetime import datetime
 from fastapi.responses import JSONResponse
 

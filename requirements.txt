@@ -1,5 +1,6 @@
 supabase
-fastapi
+fastapi==0.141.1 # Versão testada localmente, anterior a telemetria nativa - (04/12/26)
+uvicorn[standard]
 uvicorn
 python-dotenv
 pyjwt
