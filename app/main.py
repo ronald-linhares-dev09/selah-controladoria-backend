@@ -34,7 +34,6 @@ async def tratar_erro(request : Request, exc : APIError):
 app.include_router(clientes.router_v1, prefix='/v1')
 app.include_router(contratos.router_v1, prefix='/v1')
 app.include_router(questionario.router_v1, prefix='/v1')
-app.include_router(teste.router_teste, prefix="")
 
 
  
